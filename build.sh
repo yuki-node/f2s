@@ -31,7 +31,7 @@ mkdir -p "$helper/Contents/MacOS"
 cp "$project_dir/Resources/QuitInfo.plist" "$helper/Contents/Info.plist"
 plutil -insert CFBundleShortVersionString -string "$version" "$helper/Contents/Info.plist"
 plutil -insert CFBundleVersion -string "$revision" "$helper/Contents/Info.plist"
-cp "$project_dir/Resources/AppIcon.icns" "$extension/Contents/Resources/AppIcon.icns"
+cp "$project_dir/FinderExtension/ToolbarIcon.png" "$project_dir/FinderExtension/ToolbarIcon@2x.png" "$extension/Contents/Resources/"
 cp "$project_dir/Resources/AppIcon.icns" "$contents/Resources/AppIcon.icns"
 /usr/bin/osacompile -o "$contents/Resources/finder-directory.scpt" "$project_dir/Sources/App/finder-directory.applescript"
 

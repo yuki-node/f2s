@@ -12,9 +12,7 @@ final class FinderMenu: FIFinderSync {
     override var toolbarItemName: String { "f2s" }
     override var toolbarItemToolTip: String { "打开 Shell、复制路径或新建文件" }
     override var toolbarItemImage: NSImage {
-        let image = Bundle(for: Self.self).image(forResource: "AppIcon") ?? NSImage(named: NSImage.folderName)!
-        image.size = NSSize(width: 16, height: 16)
-        return image
+        Bundle(for: Self.self).image(forResource: "ToolbarIcon") ?? super.toolbarItemImage
     }
 
     override func menu(for menuKind: FIMenuKind) -> NSMenu? {
